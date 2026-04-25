@@ -1,4 +1,4 @@
-public class EnemigoJefe implements Enemigo{
+public class EnemigoJefe implements Enemigo {
     private String nombre;
     private String textura;
     private String sonido;

@@ -1,7 +1,7 @@
 import java.util.HashMap;
 import java.util.Map;
 
-class RegistroDePrototipos {
+public class RegistroDePrototipos {
     private Map<String, Enemigo> prototipos = new HashMap<>();
 
     public void guardarPrototipo(String llave, Enemigo prototipo) {
