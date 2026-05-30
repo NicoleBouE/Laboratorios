@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="abd3fe92-6adf-4e63-8666-b7e25a40916f" name="Changes" comment="Template Method">
+      <change beforePath="$PROJECT_DIR$/Prototype.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Enemigo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/EnemigoJefe.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/MainPrototype.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/RegistroDePrototipos.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="module-info" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$/Prototype" value="Composite" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;NicoleBouE&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/NicoleBouE/Laboratorios.git&quot;,
+    &quot;accountId&quot;: &quot;6129edcb-d0bc-45ca-8e44-bf29d8acd60e&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3CBa2iYwmvfQjq3oQXKom526AjO" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "Application.MainComposite.executor": "Run",
+    "Application.MainPrototype.executor": "Run",
+    "Application.MainTemplate.executor": "Run",
+    "Application.TemplateMethod.MainTemplate.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultAutoModeForALLUsers.v1": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "Template-Method",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/charl/OneDrive - Estudiantes ITCR/TEC/Quinto_semestre/Diseño/Laboratorios/Composite",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.29885057",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\charl\OneDrive - Estudiantes ITCR\TEC\Quinto_semestre\Diseño\Laboratorios\Composite" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\charl\OneDrive - Estudiantes ITCR\TEC\Quinto_semestre\Diseño\Laboratorios" />
+      <recent name="C:\Users\charl\OneDrive - Estudiantes ITCR\TEC\Quinto_semestre\Diseño\Laboratorios\Prototype" />
+      <recent name="C:\Users\charl\OneDrive - Estudiantes ITCR\TEC\Quinto_semestre\Diseño\Laboratorios\Laboratorios\src" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.MainTemplate">
+    <configuration name="MainComposite" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="UNNAMED_CLASS_CONFIGURATION" value="true" />
+      <option name="MAIN_CLASS_NAME" value="MainComposite" />
+      <module name="Composite" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MainPrototype" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="MainPrototype" />
+      <module name="Prototype" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MainTemplate" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="MainTemplate" />
+      <module name="TemplateMethod" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TemplateMethod.MainTemplate" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="TemplateMethod.MainTemplate" />
+      <module name="TemplateMethod" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Application.MainPrototype" />
+      <item itemvalue="Application.MainTemplate" />
+      <item itemvalue="Application.MainComposite" />
+      <item itemvalue="Application.TemplateMethod.MainTemplate" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.MainTemplate" />
+        <item itemvalue="Application.TemplateMethod.MainTemplate" />
+        <item itemvalue="Application.MainPrototype" />
+        <item itemvalue="Application.MainComposite" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.27397.103" />
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-IU-252.27397.103" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="abd3fe92-6adf-4e63-8666-b7e25a40916f" name="Changes" comment="" />
+      <created>1775861211882</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1775861211882</updated>
+      <workItem from="1775861213313" duration="739000" />
+      <workItem from="1777087482118" duration="3540000" />
+      <workItem from="1777091876834" duration="4077000" />
+      <workItem from="1777248932857" duration="750000" />
+      <workItem from="1780093876803" duration="5607000" />
+      <workItem from="1780099612165" duration="3105000" />
+    </task>
+    <task id="LOCAL-00001" summary="Prototype">
+      <option name="closed" value="true" />
+      <created>1775861697646</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1775861697646</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Composite">
+      <option name="closed" value="true" />
+      <created>1777096295582</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1777096295582</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Template Method">
+      <option name="closed" value="true" />
+      <created>1780099978625</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1780099978626</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Template Method">
+      <option name="closed" value="true" />
+      <created>1780104125225</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1780104125225</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Template Method">
+      <option name="closed" value="true" />
+      <created>1780104201292</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1780104201292</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Template Method">
+      <option name="closed" value="true" />
+      <created>1780104210435</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1780104210435</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Template Method">
+      <option name="closed" value="true" />
+      <created>1780104211473</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1780104211473</updated>
+    </task>
+    <task id="LOCAL-00008" summary="Template Method">
+      <option name="closed" value="true" />
+      <created>1780104212043</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1780104212043</updated>
+    </task>
+    <task id="LOCAL-00009" summary="Template Method">
+      <option name="closed" value="true" />
+      <created>1780104213003</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1780104213003</updated>
+    </task>
+    <task id="LOCAL-00010" summary="Template Method">
+      <option name="closed" value="true" />
+      <created>1780104227504</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1780104227504</updated>
+    </task>
+    <task id="LOCAL-00011" summary="Template Method">
+      <option name="closed" value="true" />
+      <created>1780104228163</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1780104228163</updated>
+    </task>
+    <task id="LOCAL-00012" summary="Template Method">
+      <option name="closed" value="true" />
+      <created>1780104228715</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1780104228715</updated>
+    </task>
+    <task id="LOCAL-00013" summary="Template Method">
+      <option name="closed" value="true" />
+      <created>1780104228923</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1780104228923</updated>
+    </task>
+    <task id="LOCAL-00014" summary="Template Method">
+      <option name="closed" value="true" />
+      <created>1780104229466</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1780104229467</updated>
+    </task>
+    <task id="LOCAL-00015" summary="Template Method">
+      <option name="closed" value="true" />
+      <created>1780104239467</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1780104239467</updated>
+    </task>
+    <task id="LOCAL-00016" summary="Template Method">
+      <option name="closed" value="true" />
+      <created>1780104240624</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1780104240624</updated>
+    </task>
+    <task id="LOCAL-00017" summary="Template Method">
+      <option name="closed" value="true" />
+      <created>1780104241205</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1780104241205</updated>
+    </task>
+    <task id="LOCAL-00018" summary="Template Method">
+      <option name="closed" value="true" />
+      <created>1780104241666</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1780104241666</updated>
+    </task>
+    <task id="LOCAL-00019" summary="Template Method">
+      <option name="closed" value="true" />
+      <created>1780104252960</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1780104252960</updated>
+    </task>
+    <option name="localTasksCounter" value="20" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <ignored-roots>
+      <path value="$PROJECT_DIR$/Prototype" />
+    </ignored-roots>
+    <MESSAGE value="Prototype" />
+    <MESSAGE value="Composite" />
+    <MESSAGE value="Template Method" />
+    <option name="LAST_COMMIT_MESSAGE" value="Template Method" />
+  </component>
+</project>
