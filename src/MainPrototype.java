@@ -1,4 +1,4 @@
-public class Main {
+public class MainPrototype {
     public static void main(String[] args) {
         // Crear el original
         EnemigoJefe prototipoOriginal = new EnemigoJefe("Señor Oscuro", "Textura_4K_Ultra.png","Aullido_Sombrio.mp3");
